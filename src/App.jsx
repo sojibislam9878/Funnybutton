@@ -30,7 +30,7 @@ const App = () => {
   };
 
   const handleYesButton = () => {
-    setTitle("I knew it!!! 😒");
+    setTitle("I knew it!! You are gay!!");
   };
 
 const  handleNOButton = ()=>{
@@ -38,7 +38,7 @@ const  handleNOButton = ()=>{
 }
 
   return (
-    <div className="flex justify-center items-center h-screen bg-gray-100">
+    <div className="flex justify-center items-center h-screen bg-gray-100 ">
       <div
         ref={containerRef}
         className="relative w-5/6 h-4/6 lg:w-4/6 bg-white rounded-lg shadow-lg"
@@ -54,7 +54,7 @@ const  handleNOButton = ()=>{
           >
             <button
               onClick={handleYesButton}
-              className="bg-green-400 hover:bg-green-500 px-4 py-3 text-lg font-semibold rounded-md capitalize text-white"
+              className="bg-green-500 hover:bg-green-600 px-4 py-3 text-lg font-semibold rounded-md capitalize text-white"
             >
               Yes
             </button>
