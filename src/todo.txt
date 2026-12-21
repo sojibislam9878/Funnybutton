@@ -1,0 +1,10 @@
+Funnybutton is a playful React and Vite web application.
+It presents users with a humorous “Are you gay?” question.
+The interface uses Tailwind CSS for clean, responsive styling.
+Two buttons offer “Yes” and “No” response choices.
+Clicking “Yes” changes the title to a teasing confirmation message.
+The “No” button moves randomly within its container.
+It also moves when the user hovers over it.
+Position changes are calculated using the container’s dimensions.
+The project uses React hooks for state and DOM interactions.
+It is designed as a lightweight interactive joke website.
